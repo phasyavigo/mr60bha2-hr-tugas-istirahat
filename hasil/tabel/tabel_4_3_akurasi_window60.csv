@@ -1,0 +1,4 @@
+perbandingan,n_window,mae_bpm,bias_bpm,loa_bawah_bpm,loa_atas_bpm,window_selisih_maks_5bpm_pct
+offline,380,2.4481,0.1931,-10.3769,10.7631,87.3684
+realtime_acuan_pusat_window,380,1.9591,-0.4398,-7.3575,6.4780,90.2632
+realtime_acuan_waktu_t,380,2.3466,-0.4767,-7.9417,6.9882,89.4737

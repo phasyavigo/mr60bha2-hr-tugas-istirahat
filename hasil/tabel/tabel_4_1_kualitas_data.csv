@@ -1,0 +1,11 @@
+peserta,varian,laju_radar_pasang_per_s,radar_hilang_s,radar_hilang_maks_satu_blok_s,rpeak_cocok_rr_h10_pct,status
+P01,motorik_awal,14.1572,0.7060,0.7060,100.0000,OK
+P02,motorik_akhir,14.1501,1.6930,0.9170,100.0000,OK
+P03,motorik_awal,14.1528,1.0580,0.6350,99.9096,OK
+P04,motorik_awal,14.1469,1.4800,0.5640,100.0000,OK
+P05,motorik_awal,14.1460,1.7620,0.5640,100.0000,OK
+P06,motorik_akhir,14.1492,1.5520,0.8470,100.0000,OK
+P07,motorik_awal,14.1417,1.9750,0.7050,100.0000,OK
+P08,motorik_akhir,14.1440,1.9750,0.7760,100.0000,OK
+P09,motorik_awal,14.1427,1.9040,0.9170,100.0000,OK
+P10,motorik_akhir,14.0690,8.8870,5.2200,100.0000,ditandai (blok baseline)

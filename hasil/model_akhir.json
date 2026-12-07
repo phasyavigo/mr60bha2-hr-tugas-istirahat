@@ -1,0 +1,15 @@
+{
+ "algoritma": "Regresi logistik, fitur ΔIBI, window 60 s, dilatih pada 300 window P01–P10",
+ "aturan": "tugas jika ΔIBI < ambang_ms, selain itu istirahat",
+ "ambang_ms": -11.909195193388284,
+ "keterlambatan_keputusan_s": 46.5,
+ "standarisasi": {
+  "rata_rata_ms": -13.5992407784053,
+  "simpangan_ms": 50.839084582271774
+ },
+ "regresi_logistik": {
+  "koefisien": -0.23215913891145395,
+  "intersep": 0.007717674914144217
+ },
+ "catatan": "ΔIBI = IBI rata-rata window − IBI rata-rata window baseline orang yang sama; IBI = 60000/HR real-time"
+}

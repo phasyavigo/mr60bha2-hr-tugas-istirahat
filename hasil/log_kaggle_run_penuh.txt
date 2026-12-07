@@ -1,0 +1,59 @@
+# Log run penuh notebook di Kaggle (versi 3, 7 Desember 2026, 4 CPU)
+# HITUNG_ULANG = True: semua HR radar dan puncak R dihitung dari folder mentah/ dataset.
+# Hanya keluaran teks (stdout); tabel Markdown ditampilkan di notebook.
+
+data: /kaggle/input/datasets/phasyavigo/radar-hr-tugas-istirahat
+peserta: P01, P02, P03, P04, P05, P06, P07, P08, P09, P10 | HITUNG_ULANG = True
+P05, varian motorik_awal | jarak radar 40.0 cm
+P05: 27268 pasang frame, laju 14.14 pasang/s, 3836 frame HR offline
+P05: ECG 130.0 Hz, 2580 puncak R, HR ECG 63.0–93.6 bpm
+P01 selesai dalam 13.2 menit (1/10)
+P02 selesai dalam 13.2 menit (2/10)
+P03 selesai dalam 13.2 menit (3/10)
+P04 selesai dalam 13.2 menit (4/10)
+P05 selesai dalam 13.2 menit (5/10)
+P07 selesai dalam 13.1 menit (6/10)
+P08 selesai dalam 13.2 menit (7/10)
+P06 selesai dalam 13.2 menit (8/10)
+P09 selesai dalam 8.4 menit (9/10)
+P10 selesai dalam 8.4 menit (10/10)
+selesai dalam 34.7 menit (4 CPU)
+P01 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P02 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 7.33e-10 s
+P03 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P04 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P05 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 7.69e-06 s
+P06 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P07 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P08 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+P09 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 7.33e-10 s
+P10 cek olahan: HR offline beda maks 5.00e-10 bpm, real-time 3736 langkah beda maks 5.00e-10 bpm, puncak R beda maks 5.00e-10 s
+laju terendah satu blok 13.66 pasang/s; cocok terendah satu blok 96.2%; jenuh maks 0.00%
+4.1: 40 dari 40 angka sama dengan skripsi
+Offline                          ≤5 bpm 80.7% | bias -0.19 bpm | MAE diam 2.22, tugas 4.52 | P05–P10 ≤5 bpm 78.5%
+Real-time, acuan pusat window    ≤5 bpm 76.7% | bias -0.52 bpm | MAE diam 2.82, tugas 4.58 | P05–P10 ≤5 bpm 75.5%
+Real-time, acuan waktu t         ≤5 bpm 63.0% | bias -0.55 bpm | MAE diam 4.42, tugas 5.92 | P05–P10 ≤5 bpm 62.1%
+keterlambatan HR real-time: 16.5 s (per peserta 15.5–23.5 s)
+380 window (38 per peserta)
+median MAE 3.54 bpm = titik tengah P04 (3.17) dan P07 (3.91); contoh: P07
+4.2: 86 dari 86 angka sama dengan skripsi
+HR ECG baseline 90.1 ± 12.4 bpm (75.2–114.7)
+4.3: 51 dari 51 angka sama dengan skripsi
+window 60 s: 300 window (200 tugas, 100 istirahat), 30 per peserta
+window 120 s: 220 window (140 tugas, 80 istirahat), 22 per peserta
+3.7: 2 dari 2 angka sama dengan skripsi
+4.4: 154 dari 154 angka sama dengan skripsi
+window  60 s: keterlambatan keputusan ≈ 16.5 + 30 = 46.5 s
+window 120 s: keterlambatan keputusan ≈ 16.5 + 60 = 76.5 s
+BA tertinggi pada window 60 s: Regresi logistik (ΔIBI), BA 0.588, p terhadap 0,5 = 0.066, selisih terhadap aturan A +0.028 (p = 0.35)
+Model akhir: tugas jika ΔIBI < -11.9 ms (lipatan LOSO -18.2 sampai -7.7 ms); pada HR baseline 90 bpm setara kenaikan 1.6 bpm
+proporsi window diprediksi tugas per blok: {'motorik': 0.35, 'chimp1': 0.47, 'chimp2': 0.66, 'pemulihan': 0.35}
+pembanding aturan A: recall tugas 0.66, recall istirahat 0.46, proporsi per blok {'motorik': 0.5, 'chimp1': 0.64, 'chimp2': 0.76, 'pemulihan': 0.54}
+4.5: 9 dari 9 angka sama dengan skripsi
+Total: 342 dari 342 angka sama dengan skripsi (toleransi relatif 1e-6)
+  3.7: 2/2
+  4.1: 40/40
+  4.2: 86/86
+  4.3: 51/51
+  4.4: 154/154
+  4.5: 9/9

@@ -1,0 +1,7 @@
+window_s,pembanding,ba,ba_sd,peserta_ba_di_atas_0_5,p_terhadap_0_5_satu_sisi
+60,Kontrol urutan blok (waktu window),0.7150,0.1420,10,0.0010
+60,Aturan A (ΔIBI < 0) dengan HR ECG,0.6025,0.1450,7,0.0156
+60,Regresi logistik (ΔIBI) dengan HR ECG,0.5750,0.1837,6,0.1367
+120,Kontrol urutan blok (waktu window),0.7393,0.1060,10,0.0010
+120,Aturan A (ΔIBI < 0) dengan HR ECG,0.6429,0.1827,7,0.0156
+120,Regresi logistik (ΔIBI) dengan HR ECG,0.5670,0.2029,4,0.1719

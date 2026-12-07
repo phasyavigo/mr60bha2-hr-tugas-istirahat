@@ -1,0 +1,13 @@
+window_s,algoritma,ba,ba_sd,peserta_ba_di_atas_0_5,p_terhadap_0_5_satu_sisi,selisih_terhadap_aturan_a,p_terhadap_aturan_a_dua_sisi
+60,Aturan A (ΔIBI < 0),0.5600,0.1319,6,0.1055,0.0000,1.0000
+60,Aturan B (ΔIBI < ambang),0.5750,0.1590,7,0.0938,0.0150,0.5391
+60,Regresi logistik (ΔIBI),0.5875,0.1638,7,0.0664,0.0275,0.3477
+60,LDA (ΔIBI),0.5825,0.1625,7,0.0752,0.0225,0.4570
+60,Regresi logistik (ΔIBI + tren),0.5775,0.1277,7,0.0488,0.0175,0.5430
+60,LDA (ΔIBI + tren),0.5800,0.1246,7,0.0410,0.0200,0.4766
+120,Aturan A (ΔIBI < 0),0.6089,0.1449,7,0.0312,0.0000,1.0000
+120,Aturan B (ΔIBI < ambang),0.6420,0.1975,6,0.0273,0.0330,0.3633
+120,Regresi logistik (ΔIBI),0.5821,0.1868,6,0.1152,-0.0268,0.5312
+120,LDA (ΔIBI),0.5821,0.1868,6,0.1152,-0.0268,0.5312
+120,Regresi logistik (ΔIBI + tren),0.5705,0.1679,6,0.1172,-0.0384,0.3555
+120,LDA (ΔIBI + tren),0.5705,0.1679,6,0.1172,-0.0384,0.3555

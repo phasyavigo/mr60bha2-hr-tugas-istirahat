@@ -1,0 +1,3 @@
+kelas_sebenarnya,diprediksi_tugas,diprediksi_istirahat,recall
+tugas,105,95,0.5250
+istirahat,35,65,0.6500
