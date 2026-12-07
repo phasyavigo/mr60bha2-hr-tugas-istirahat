@@ -1,0 +1,8 @@
+# Perekaman (perekaman/) dan alat firmware (firmware/). Versi yang dipakai saat perekaman skripsi.
+numpy>=1.26
+bleak==3.0.2              # Polar H10 lewat BLE
+pyserial==3.5             # radar lewat XIAO ESP32-C6 (USB)
+pyside6-essentials==6.12.0  # jendela tugas (chimp_game.py)
+sounddevice==0.5.6        # nada umpan balik tugas
+esptool==5.6.0            # flash firmware XIAO
+xmodem==0.4.5             # patch aplikasi radar (alat akkauppi)
