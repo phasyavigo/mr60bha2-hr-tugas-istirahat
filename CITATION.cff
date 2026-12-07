@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Bila memakai kode atau data ini, kutip skripsi berikut."
+title: "Evaluasi Laju Detak Jantung Real-Time dari Radar Gelombang Milimeter untuk Membedakan Saat Mengerjakan Tugas Komputer dan Saat Istirahat"
+type: software
+authors:
+  - family-names: "Nugroho"
+    given-names: "Phasya Vigo Khalil"
+license: MIT
+repository-code: "https://github.com/phasyavigo/mr60bha2-hr-tugas-istirahat"
+keywords:
+  - millimeter-wave radar
+  - heart rate
+  - MR60BHA2
+  - ADT6101P
+  - real-time
+  - leave-one-subject-out
+preferred-citation:
+  type: thesis
+  title: "Evaluasi Laju Detak Jantung Real-Time dari Radar Gelombang Milimeter untuk Membedakan Saat Mengerjakan Tugas Komputer dan Saat Istirahat"
+  authors:
+    - family-names: "Nugroho"
+      given-names: "Phasya Vigo Khalil"
+  thesis-type: "Skripsi"
+  institution:
+    name: "Fakultas Ilmu Komputer, Universitas Brawijaya"
+    city: "Malang"
+  year: 2026

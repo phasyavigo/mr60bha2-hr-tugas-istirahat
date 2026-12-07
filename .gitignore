@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# dataset yang diunduh dari Kaggle dan hasil run notebook lokal
+/data/
+analisis/run_*.ipynb
+# perekaman: identitas peserta dan data mentah tidak masuk repo
+perekaman/participants.csv
+perekaman/data/
+perekaman/log/
+# firmware build
+firmware/esp32/.pio/
+firmware/esp32/build/
