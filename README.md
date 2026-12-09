@@ -1,6 +1,5 @@
 # Evaluasi Laju Detak Jantung Real-Time dari Radar Gelombang Milimeter untuk Membedakan Saat Mengerjakan Tugas Komputer dan Saat Istirahat
 
-Kode skripsi Phasya Vigo Khalil Nugroho, Program Studi Teknik Komputer, Fakultas Ilmu Komputer, Universitas Brawijaya (2026).
 
 Penelitian ini menjawab tiga pertanyaan:
 1. Seberapa akurat HR yang diestimasi dari modul radar 60 GHz Seeed MR60BHA2 (chip ADT6101P) dibandingkan dengan HR dari ECG (Polar H10), bila HR dihitung secara *offline* dan secara *real-time*?
